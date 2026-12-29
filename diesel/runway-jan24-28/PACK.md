@@ -652,7 +652,7 @@ Replacement photos for the 6 held slots. Fresh Wikimedia Commons sources, checke
 ```text
 Put a real rear shock under your 2005–2016 Super Duty.
 
-This FOX 2.5 Performance Series IFP rear shock fits 2005–2016 Ford F-250 Super Duty 6.7L Power Stroke trucks at 0 to 1.5 inches of lift. It uses a 2.5-inch aluminum body, velocity-sensitive damping, and an internal floating piston, and it is rebuildable. We have it in stock.
+This FOX 2.5 Performance Series IFP rear shock fits 2005–2016 Ford F-250 Super Duty diesel trucks (6.0L, 6.4L and 6.7L Power Stroke) at 0 to 1.5 inches of lift. It uses a 2.5-inch aluminum body, velocity-sensitive damping, and an internal floating piston, and it is rebuildable. We have it in stock.
 
 Shop: https://ballisticdiesel.com/fox-05-16-ford-super-duty-0-1-5in-lift-rear-2-5-perf-series-ifp-hto-shock-fox987-24-054/?utm_source=facebook&utm_medium=social&utm_campaign=diesel_runway_0125_fox_0516_sd_rear_shock
 
@@ -663,7 +663,7 @@ Shop: https://ballisticdiesel.com/fox-05-16-ford-super-duty-0-1-5in-lift-rear-2-
 ```text
 Put a real rear shock under your 2005–2016 Super Duty.
 
-This FOX 2.5 Performance Series IFP rear shock fits 2005–2016 Ford F-250 Super Duty 6.7L Power Stroke trucks at 0 to 1.5 inches of lift. It uses a 2.5-inch aluminum body, velocity-sensitive damping, and an internal floating piston, and it is rebuildable. We have it in stock.
+This FOX 2.5 Performance Series IFP rear shock fits 2005–2016 Ford F-250 Super Duty diesel trucks (6.0L, 6.4L and 6.7L Power Stroke) at 0 to 1.5 inches of lift. It uses a 2.5-inch aluminum body, velocity-sensitive damping, and an internal floating piston, and it is rebuildable. We have it in stock.
 
 Tap the link in bio or comment LINK for the direct product link.
 
