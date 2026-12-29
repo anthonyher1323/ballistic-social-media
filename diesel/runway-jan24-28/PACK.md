@@ -636,3 +636,101 @@ Tap the link in bio or comment LINK for the direct product link.
 ```
 
 ---
+
+## v2 fixes
+
+Replacement photos for the 6 held slots. Fresh Wikimedia Commons sources, checked against the multi-crop pHash + dHash index of Metricool `8856747` media (Dec 1, 2026–Feb 5, 2027) plus every image under `diesel/`. Jan 26 Story stays: it is cropped from slide 3, not the repeated slide 2. Jan 27 Story stays: it is cropped from slide 2, not the repeated slide 1.
+
+### 1. Mon Jan 25, 2027 — 12:00 PM MST — `fox987-24-054`
+
+- **Feed Image URL(s) (1080×1350):**
+  - Slide 1: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan25_1200_feed_4x5_v2.jpg`
+- **Story Image URL (1080×1920):** `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan25_1200_story_9x16_v2.jpg`
+- **Source:** https://commons.wikimedia.org/wiki/File:Ford_F-250_Super_Duty_Harley-Davidson_Crew_Cab.jpg — License: **Public domain**. Dark 2008–2010 Ford F-250 Super Duty Crew Cab (8-lug HD), inside the 2005–2016 fitment.
+
+#### Facebook Caption
+```text
+Put a real rear shock under your 2005–2016 Super Duty.
+
+This FOX 2.5 Performance Series IFP rear shock fits 2005–2016 Ford F-250 Super Duty 6.7L Power Stroke trucks at 0 to 1.5 inches of lift. It uses a 2.5-inch aluminum body, velocity-sensitive damping, and an internal floating piston, and it is rebuildable. We have it in stock.
+
+Shop: https://ballisticdiesel.com/fox-05-16-ford-super-duty-0-1-5in-lift-rear-2-5-perf-series-ifp-hto-shock-fox987-24-054/?utm_source=facebook&utm_medium=social&utm_campaign=diesel_runway_0125_fox_0516_sd_rear_shock
+
+#BallisticDiesel #PowerStroke #FordSuperDuty #F250 #FOX #DieselSuspension
+```
+
+#### Instagram Caption
+```text
+Put a real rear shock under your 2005–2016 Super Duty.
+
+This FOX 2.5 Performance Series IFP rear shock fits 2005–2016 Ford F-250 Super Duty 6.7L Power Stroke trucks at 0 to 1.5 inches of lift. It uses a 2.5-inch aluminum body, velocity-sensitive damping, and an internal floating piston, and it is rebuildable. We have it in stock.
+
+Tap the link in bio or comment LINK for the direct product link.
+
+#BallisticDiesel #PowerStroke #FordSuperDuty #F250 #FOX #DieselSuspension
+```
+
+### 2. Mon Jan 25, 2027 — 5:00 PM MST — `bil24-285704`
+
+- **Feed Image URL(s) (1080×1350):**
+  - Slide 1: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan25_1700_feed_4x5_v2.jpg`
+- **Story Image URL (1080×1920):** `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan25_1700_story_9x16_v2.jpg`
+- **Source:** https://commons.wikimedia.org/wiki/File:Ram_2500_Laramie_Heavy_Duty_Crew_Cab_2014_(16330261513).jpg — License: **CC BY-SA 2.0**. Silver 2014 Ram 2500 Laramie Heavy Duty Crew Cab (8-lug HD).
+- **Captions:** unchanged.
+
+### 3. Tue Jan 26, 2027 — 10:00 AM MST — `fassDIFSRAM4001`
+
+- **Feed Image URL(s) (1080×1350), slide order:**
+  - Slide 1: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan26_1000_s1_4x5.jpg`
+  - Slide 2: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan26_1000_s2_4x5_v2.jpg`
+  - Slide 3: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan26_1000_s3_4x5.jpg`
+- **Story Image URL (1080×1920):** `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan26_1000_story_9x16.jpg` (unchanged; source is slide 3, not the repeated slide 2)
+- **Slide 2 source:** https://commons.wikimedia.org/wiki/File:23_Ram_2500_Rebel.jpg — License: **CC0**. Gray 2023 Ram 2500 Rebel (8-lug HD Cummins).
+- **Captions:** unchanged.
+
+### 4. Wed Jan 27, 2027 — 10:00 AM MST — `mbrpS6289BLK`
+
+- **Feed Image URL(s) (1080×1350), slide order:**
+  - Slide 1: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan27_1000_s1_4x5_v2.jpg`
+  - Slide 2: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan27_1000_s2_4x5.jpg`
+  - Slide 3: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan27_1000_s3_4x5.jpg`
+- **Story Image URL (1080×1920):** `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan27_1000_story_9x16.jpg` (unchanged; source is slide 2, not the repeated slide 1)
+- **Slide 1 source:** https://commons.wikimedia.org/wiki/File:%2717-%2719_Ford_F-350_Super_Duty_Crew_Cab_Varina_Aluminium.jpg — License: **Public domain**. Black 2017–2019 Ford F-350 Super Duty Crew Cab (8-lug HD).
+- **Captions:** unchanged.
+
+### 5. Thu Jan 28, 2027 — 12:00 PM MST — `mbrpS6130SLM`
+
+- **Feed Image URL(s) (1080×1350):**
+  - Slide 1: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan28_1200_feed_4x5_v2.jpg`
+- **Story Image URL (1080×1920):** `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan28_1200_story_9x16_v2.jpg`
+- **Source:** https://commons.wikimedia.org/wiki/File:Ram_2500_SLT_2011_(39918901210).jpg — License: **CC BY-SA 2.0**. White 2011 Ram 2500 SLT Heavy Duty (8-lug), inside the 2007–2012 fitment. Feed and Story recropped so the grille and front bumper stay in frame.
+
+#### Facebook Caption
+```text
+A 4-inch filter-back for your 2007–2012 Cummins.
+
+The MBRP Armor Plus 4-inch filter-back exhaust fits 2007–2012 Ram 2500 and 3500 6.7L Cummins trucks. It uses mandrel-bent T409 stainless tubing, a single side exit, and no muffler, with bolt-on installation. We have it in stock.
+
+Shop: https://ballisticdiesel.com/mbrp-07-12-dodge-ram-2500-3500-cummins-6-7l-4in-filter-back-single-side-exit-no-muffler-mbrps6130slm/?utm_source=facebook&utm_medium=social&utm_campaign=diesel_runway_0128_mbrp_0712_ram_exhaust
+
+#BallisticDiesel #Cummins #Ram2500 #Ram3500 #MBRP #DieselExhaust
+```
+
+#### Instagram Caption
+```text
+A 4-inch filter-back for your 2007–2012 Cummins.
+
+The MBRP Armor Plus 4-inch filter-back exhaust fits 2007–2012 Ram 2500 and 3500 6.7L Cummins trucks. It uses mandrel-bent T409 stainless tubing, a single side exit, and no muffler, with bolt-on installation. We have it in stock.
+
+Tap the link in bio or comment LINK for the direct product link.
+
+#BallisticDiesel #Cummins #Ram2500 #Ram3500 #MBRP #DieselExhaust
+```
+
+### 6. Thu Jan 28, 2027 — 5:00 PM MST — `afe53-10004D`
+
+- **Feed Image URL(s) (1080×1350):**
+  - Slide 1: `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan28_1700_feed_4x5_v2.jpg`
+- **Story Image URL (1080×1920):** `https://ballistic-social-media.onrender.com/diesel/runway-jan24-28/jan28_1700_story_9x16_v2.jpg`
+- **Source:** https://commons.wikimedia.org/wiki/File:%2717_Ford_F-350_Super_Duty_Regular_Cab.jpg — License: **Public domain**. Red 2017 Ford F-350 Super Duty (8-lug HD). Dealer plate is in the photo, not an added overlay.
+- **Captions:** unchanged.
