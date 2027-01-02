@@ -6,7 +6,7 @@ Status: **3 of 10 candidates cut.** Anthony approved stock riding Reels with bra
 
 ### 1. Proposed Jan 15, 5:00 PM MST — weakest queued 5 PM post
 - File: `/workspace/hq-social/reel-candidates-jan2/ps-reel-jan15-1700-35627389.mp4`
-- Hosted URL: pending repo push
+- Hosted URL: https://raw.githubusercontent.com/anthonyher1323/ballistic-social-media/main/powersports/reels-jan2/ps-reel-jan15-1700-35627389.mp4 (HTTP 200, 31772187 bytes, commit d983fa3)
 - Source: Pexels video 35627389, Pexels License (commercial use allowed, no attribution required). Native vertical 2160×3840, full clip 10.77 s.
 - Music: Mixkit 78 “Sports Rock” by Ahjay Stelino, Mixkit Stock Music Free License (commercial/social use, no attribution required). Not found in PowerSports music logs for the last 30 days. ffprobe: AAC stereo 48 kHz, audio duration 10.75 s. Mean volume −16.0 dB.
 - Output: 1080×1920, 10.77 s, full-bleed, no text overlay.
@@ -31,7 +31,7 @@ https://ballisticpowersports.com/?utm_source=instagram&utm_medium=social&utm_cam
 
 ### 2. Proposed Jan 13, 5:00 PM MST
 - File: `/workspace/hq-social/reel-candidates-jan2/ps-reel-jan13-1700-5319273.mp4`
-- Hosted URL: pending repo push
+- Hosted URL: https://raw.githubusercontent.com/anthonyher1323/ballistic-social-media/main/powersports/reels-jan2/ps-reel-jan13-1700-5319273.mp4 (HTTP 200, 26359270 bytes, commit d983fa3)
 - Source: Pexels video 5319273, Pexels License. Native vertical 1080×1920, 11.43 s.
 - Music: Mixkit 998 “Hooligans” by Michael Ramir C., Mixkit Stock Music Free License. Not found in PowerSports music logs. ffprobe: AAC stereo 48 kHz, audio duration 11.43 s. Mean volume −16.0 dB.
 - Output: 1080×1920, 11.43 s, full-bleed, no text overlay.
@@ -56,7 +56,7 @@ https://ballisticpowersports.com/?utm_source=instagram&utm_medium=social&utm_cam
 
 ### 3. Proposed Jan 7, 5:00 PM MST — flag series proximity
 - File: `/workspace/hq-social/reel-candidates-jan2/ps-reel-jan07-1700-9839433.mp4`
-- Hosted URL: pending repo push
+- Hosted URL: https://raw.githubusercontent.com/anthonyher1323/ballistic-social-media/main/powersports/reels-jan2/ps-reel-jan07-1700-9839433.mp4 (HTTP 200, 19209976 bytes, commit d983fa3)
 - Source: Pexels video 9839433, Pexels License. Landscape 1920×1080, center-cropped to 9:16. Trimmed source 3.6–11.8 s so the empty forest opening is gone. Output 8.20 s.
 - Series note: 9839433 is in the same forest shoot as skipped look-alikes 9839429, 9839431 and 9839423, and used 9839422 / 9839436. Pairwise dhash against those siblings was 94–113, and this clip is an ATV side pass, not the same UTV/buggy shot. Parent should reject it if the video check treats the series as a look-alike.
 - Music: Mixkit 51 “Sports Highlights”, Mixkit Stock Music Free License. Not found in PowerSports music logs. ffprobe: AAC stereo 48 kHz, audio duration 8.20 s. Mean volume −16.5 dB.
